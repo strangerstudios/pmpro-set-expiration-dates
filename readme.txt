@@ -22,7 +22,7 @@ This expiration date will override any expiration period set on the level.
 
 == Installation ==
 
-1. Upload the `pmpro-set-expiration-date` directory to the `/wp-content/plugins/` directory of your site.
+1. Upload the `pmpro-set-expiration-dates` directory to the `/wp-content/plugins/` directory of your site.
 1. Activate the plugin through the 'Plugins' menu in WordPress.
 1. Change the expiration date on the edit levels and edit discount code pages.
 
